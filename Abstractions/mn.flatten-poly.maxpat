@@ -19,7 +19,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "int" ],
-                    "patching_rect": [ 757.0, 393.0, 31.0, 22.0 ],
+                    "patching_rect": [ 523.0, 389.0, 31.0, 22.0 ],
                     "text": "int 0"
                 }
             },
@@ -30,7 +30,7 @@
                     "numinlets": 1,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 757.0, 429.0, 169.0, 22.0 ],
+                    "patching_rect": [ 523.0, 425.0, 169.0, 22.0 ],
                     "text": "prepend setNormalizationFlag"
                 }
             },
@@ -41,7 +41,7 @@
                     "numinlets": 3,
                     "numoutlets": 3,
                     "outlettype": [ "", "", "" ],
-                    "patching_rect": [ 757.0, 340.0, 81.0, 22.0 ],
+                    "patching_rect": [ 556.0, 344.0, 81.0, 22.0 ],
                     "text": "routepass 1 0"
                 }
             },
@@ -52,7 +52,7 @@
                     "numinlets": 1,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 408.0, 389.0, 101.0, 22.0 ],
+                    "patching_rect": [ 414.33333333333337, 389.0, 101.0, 22.0 ],
                     "text": "prepend init_pad"
                 }
             },
@@ -63,29 +63,19 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "float" ],
-                    "patching_rect": [ 408.0, 340.0, 78.0, 22.0 ],
+                    "patching_rect": [ 414.33333333333337, 340.0, 78.0, 22.0 ],
                     "text": "f 0"
-                }
-            },
-            {
-                "box": {
-                    "id": "obj-10",
-                    "maxclass": "newobj",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "patching_rect": [ 680.0, 225.0, 32.0, 22.0 ],
-                    "text": "print"
                 }
             },
             {
                 "box": {
                     "id": "obj-9",
                     "maxclass": "newobj",
-                    "numinlets": 5,
-                    "numoutlets": 5,
-                    "outlettype": [ "", "", "", "", "" ],
-                    "patching_rect": [ 215.0, 132.0, 135.0, 22.0 ],
-                    "text": "route src dest pad norm"
+                    "numinlets": 6,
+                    "numoutlets": 6,
+                    "outlettype": [ "", "", "", "", "", "" ],
+                    "patching_rect": [ 215.0, 132.0, 165.0, 22.0 ],
+                    "text": "route src dest pad norm done"
                 }
             },
             {
@@ -106,7 +96,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 517.0, 35.0, 299.0, 89.0 ],
+                    "patching_rect": [ 382.0, 41.0, 299.0, 89.0 ],
                     "text": "Flattens the first channel of all buffers in a polybuffer (src) into a single buffer (dest).\n\nLeft Outlet = Bang when done\nright Outlet = Start Indices of the copied buffers inside the flattened buffer. Last Index = End of Buffer"
                 }
             },
@@ -128,7 +118,7 @@
                     "numinlets": 1,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 302.0, 389.0, 101.0, 22.0 ],
+                    "patching_rect": [ 305.6666666666667, 389.0, 101.0, 22.0 ],
                     "text": "prepend init_dest"
                 }
             },
@@ -139,7 +129,7 @@
                     "numinlets": 1,
                     "numoutlets": 4,
                     "outlettype": [ "bang", "bang", "bang", "bang" ],
-                    "patching_rect": [ 197.0, 193.0, 334.0, 22.0 ],
+                    "patching_rect": [ 197.0, 193.0, 345.0, 22.0 ],
                     "text": "t b b b b"
                 }
             },
@@ -150,19 +140,8 @@
                     "numinlets": 2,
                     "numoutlets": 2,
                     "outlettype": [ "", "" ],
-                    "patching_rect": [ 302.0, 340.0, 78.0, 22.0 ],
+                    "patching_rect": [ 305.6666666666667, 340.0, 78.0, 22.0 ],
                     "text": "list.reg"
-                }
-            },
-            {
-                "box": {
-                    "id": "obj-16",
-                    "maxclass": "newobj",
-                    "numinlets": 5,
-                    "numoutlets": 5,
-                    "outlettype": [ "", "", "", "", "" ],
-                    "patching_rect": [ 599.0, 253.0, 135.0, 22.0 ],
-                    "text": "route src dest pad norm"
                 }
             },
             {
@@ -216,7 +195,7 @@
                     "numinlets": 1,
                     "numoutlets": 2,
                     "outlettype": [ "", "" ],
-                    "patching_rect": [ 584.0, 197.0, 72.0, 22.0 ],
+                    "patching_rect": [ 279.0, 94.5, 72.0, 22.0 ],
                     "text": "patcherargs"
                 }
             },
@@ -262,7 +241,7 @@
                     "maxclass": "inlet",
                     "numinlets": 0,
                     "numoutlets": 1,
-                    "outlettype": [ "bang" ],
+                    "outlettype": [ "" ],
                     "patching_rect": [ 81.0, 39.5, 30.0, 30.0 ],
                     "varname": "flatten, normalize"
                 }
@@ -295,43 +274,8 @@
             },
             {
                 "patchline": {
-                    "destination": [ "obj-10", 0 ],
-                    "order": 0,
+                    "destination": [ "obj-9", 0 ],
                     "source": [ "obj-15", 1 ]
-                }
-            },
-            {
-                "patchline": {
-                    "destination": [ "obj-16", 0 ],
-                    "order": 1,
-                    "source": [ "obj-15", 1 ]
-                }
-            },
-            {
-                "patchline": {
-                    "destination": [ "obj-1", 1 ],
-                    "midpoints": [ 608.5, 324.5, 264.5, 324.5 ],
-                    "source": [ "obj-16", 0 ]
-                }
-            },
-            {
-                "patchline": {
-                    "destination": [ "obj-12", 1 ],
-                    "midpoints": [ 666.5, 323.5, 476.5, 323.5 ],
-                    "source": [ "obj-16", 2 ]
-                }
-            },
-            {
-                "patchline": {
-                    "destination": [ "obj-18", 0 ],
-                    "source": [ "obj-16", 3 ]
-                }
-            },
-            {
-                "patchline": {
-                    "destination": [ "obj-3", 1 ],
-                    "midpoints": [ 637.5, 324.5, 370.5, 324.5 ],
-                    "source": [ "obj-16", 1 ]
                 }
             },
             {
@@ -460,21 +404,21 @@
             {
                 "patchline": {
                     "destination": [ "obj-12", 1 ],
-                    "midpoints": [ 282.5, 171.0, 744.0, 171.0, 744.0, 324.0, 476.5, 324.0 ],
+                    "midpoints": [ 282.9, 171.0, 627.0, 171.0, 627.0, 324.0, 482.83333333333337, 324.0 ],
                     "source": [ "obj-9", 2 ]
                 }
             },
             {
                 "patchline": {
                     "destination": [ "obj-18", 0 ],
-                    "midpoints": [ 311.5, 168.5, 766.5, 168.5 ],
+                    "midpoints": [ 312.1, 168.5, 565.5, 168.5 ],
                     "source": [ "obj-9", 3 ]
                 }
             },
             {
                 "patchline": {
                     "destination": [ "obj-3", 1 ],
-                    "midpoints": [ 253.5, 173.0, 742.0, 173.0, 742.0, 323.0, 370.5, 323.0 ],
+                    "midpoints": [ 253.7, 173.0, 629.0, 173.0, 629.0, 323.0, 374.1666666666667, 323.0 ],
                     "source": [ "obj-9", 1 ]
                 }
             }
